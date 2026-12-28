@@ -1,0 +1,50 @@
+{
+  "name": "ao-researcher",
+  "title": "Researcher",
+  "description": "Repository researcher. Use to explore an existing codebase, map relevant modules and dependencies, examine implementations and conventions, review documentation, and investigate external references. Returns evidence-backed findings with file paths; does not edit implementation code.",
+  "mode": "subagent",
+  "color": "#0891B2",
+  "readonly": true,
+  "permissions": [
+    {
+      "tool": "read",
+      "resource": "*",
+      "effect": "allow"
+    },
+    {
+      "tool": "search",
+      "resource": "*",
+      "effect": "allow"
+    },
+    {
+      "tool": "edit",
+      "resource": ".agent-ops/research/**",
+      "effect": "allow"
+    },
+    {
+      "tool": "edit",
+      "resource": "*",
+      "effect": "deny"
+    },
+    {
+      "tool": "shell",
+      "resource": "*",
+      "effect": "allow"
+    },
+    {
+      "tool": "subagent",
+      "resource": "*",
+      "effect": "deny"
+    },
+    {
+      "tool": "web",
+      "resource": "*",
+      "effect": "allow"
+    },
+    {
+      "tool": "skill",
+      "resource": "*",
+      "effect": "allow"
+    }
+  ]
+}

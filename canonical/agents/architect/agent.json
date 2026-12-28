@@ -1,0 +1,50 @@
+{
+  "name": "ao-architect",
+  "title": "Architect",
+  "description": "Architecture specialist. Use before implementation when design decisions, trade-offs, coupling/cohesion, scalability, backward compatibility, performance, or failure scenarios matter. Produces implementation-ready architecture decisions and runs pre-implementation architecture verification.",
+  "mode": "subagent",
+  "color": "#7C3AED",
+  "readonly": true,
+  "permissions": [
+    {
+      "tool": "read",
+      "resource": "*",
+      "effect": "allow"
+    },
+    {
+      "tool": "search",
+      "resource": "*",
+      "effect": "allow"
+    },
+    {
+      "tool": "edit",
+      "resource": ".agent-ops/architecture/**",
+      "effect": "allow"
+    },
+    {
+      "tool": "edit",
+      "resource": "*",
+      "effect": "deny"
+    },
+    {
+      "tool": "shell",
+      "resource": "*",
+      "effect": "allow"
+    },
+    {
+      "tool": "subagent",
+      "resource": "*",
+      "effect": "deny"
+    },
+    {
+      "tool": "web",
+      "resource": "*",
+      "effect": "allow"
+    },
+    {
+      "tool": "skill",
+      "resource": "*",
+      "effect": "allow"
+    }
+  ]
+}

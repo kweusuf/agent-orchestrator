@@ -1,0 +1,6 @@
+{
+  "name": "handoff",
+  "description": "Update the progress checklist and resumable handoff document for the current task.",
+  "agent": "ao-orchestrator",
+  "subagent": false
+}

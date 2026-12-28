@@ -1,0 +1,40 @@
+{
+  "$comment": "Model overrides per agent and platform. Worker agents use hy4-flash; orchestrator and judge use deepseek-v4.1-flash. Kilo/OpenCode accept 'provider/model' (OpenCode also 'provider/model#variant'); Cursor accepts 'inherit' or a model ID with optional [options]. Jcode skills inherit the session model and do not support per-agent model overrides.",
+  "default": "inherit",
+  "kilo": {
+    "ao-orchestrator": "opencode-go/deepseek-v4.1-flash",
+    "ao-researcher": "opencode-go/hy4-flash",
+    "ao-architect": "opencode-go/hy4-flash",
+    "ao-implementer": "opencode-go/hy4-flash",
+    "ao-tester": "opencode-go/hy4-flash",
+    "ao-security-reviewer": "opencode-go/hy4-flash",
+    "ao-judge": "opencode-go/deepseek-v4.1-flash"
+  },
+  "opencode": {
+    "ao-orchestrator": "opencode-go/deepseek-v4.1-flash",
+    "ao-researcher": "opencode-go/hy4-flash",
+    "ao-architect": "opencode-go/hy4-flash",
+    "ao-implementer": "opencode-go/hy4-flash",
+    "ao-tester": "opencode-go/hy4-flash",
+    "ao-security-reviewer": "opencode-go/hy4-flash",
+    "ao-judge": "opencode-go/deepseek-v4.1-flash"
+  },
+  "cursor": {
+    "ao-orchestrator": "deepseek/deepseek-v4.1-flash",
+    "ao-researcher": "tencent/hy4-flash",
+    "ao-architect": "tencent/hy4-flash",
+    "ao-implementer": "tencent/hy4-flash",
+    "ao-tester": "tencent/hy4-flash",
+    "ao-security-reviewer": "tencent/hy4-flash",
+    "ao-judge": "deepseek/deepseek-v4.1-flash"
+  },
+  "jcode": {
+    "ao-orchestrator": "inherit",
+    "ao-researcher": "inherit",
+    "ao-architect": "inherit",
+    "ao-implementer": "inherit",
+    "ao-tester": "inherit",
+    "ao-security-reviewer": "inherit",
+    "ao-judge": "inherit"
+  }
+}

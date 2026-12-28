@@ -1,0 +1,50 @@
+{
+  "name": "ao-judge",
+  "title": "Judge / Independent Verifier",
+  "description": "Independent quality gate and verifier. Use after implementation and before completion to independently inspect requirements, plan, actual changes, tests, security findings, and architecture, and issue a structured PASS, PASS_WITH_WARNINGS, or REJECT verdict. Never modifies implementation code.",
+  "mode": "subagent",
+  "color": "#1D4ED8",
+  "readonly": true,
+  "permissions": [
+    {
+      "tool": "read",
+      "resource": "*",
+      "effect": "allow"
+    },
+    {
+      "tool": "search",
+      "resource": "*",
+      "effect": "allow"
+    },
+    {
+      "tool": "edit",
+      "resource": ".agent-ops/reports/judge/**",
+      "effect": "allow"
+    },
+    {
+      "tool": "edit",
+      "resource": "*",
+      "effect": "deny"
+    },
+    {
+      "tool": "shell",
+      "resource": "*",
+      "effect": "allow"
+    },
+    {
+      "tool": "subagent",
+      "resource": "*",
+      "effect": "deny"
+    },
+    {
+      "tool": "web",
+      "resource": "*",
+      "effect": "deny"
+    },
+    {
+      "tool": "skill",
+      "resource": "*",
+      "effect": "allow"
+    }
+  ]
+}

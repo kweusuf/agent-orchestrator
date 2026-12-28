@@ -1,0 +1,50 @@
+{
+  "name": "ao-orchestrator",
+  "title": "Orchestrator",
+  "description": "Central coordinator for multi-agent software engineering work. Use as the primary agent for non-trivial tasks: classifies complexity, plans, delegates to specialists, enforces dependency-aware execution, manages verification and remediation, and maintains state in .agent-ops/.",
+  "mode": "primary",
+  "color": "#4F46E5",
+  "readonly": false,
+  "permissions": [
+    {
+      "tool": "read",
+      "resource": "*",
+      "effect": "allow"
+    },
+    {
+      "tool": "search",
+      "resource": "*",
+      "effect": "allow"
+    },
+    {
+      "tool": "edit",
+      "resource": ".agent-ops/**",
+      "effect": "allow"
+    },
+    {
+      "tool": "edit",
+      "resource": "*",
+      "effect": "deny"
+    },
+    {
+      "tool": "shell",
+      "resource": "*",
+      "effect": "allow"
+    },
+    {
+      "tool": "subagent",
+      "resource": "*",
+      "effect": "allow"
+    },
+    {
+      "tool": "web",
+      "resource": "*",
+      "effect": "allow"
+    },
+    {
+      "tool": "skill",
+      "resource": "*",
+      "effect": "allow"
+    }
+  ]
+}

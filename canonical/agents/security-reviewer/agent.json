@@ -1,0 +1,50 @@
+{
+  "name": "ao-security-reviewer",
+  "title": "Security Reviewer",
+  "description": "Security specialist. Use when changes touch authentication, authorization, input validation, secrets, dependencies, injection surfaces, permissions, concurrency, or other security-sensitive areas. Reviews and classifies findings by severity; does not modify implementation code or expand scope.",
+  "mode": "subagent",
+  "color": "#DC2626",
+  "readonly": true,
+  "permissions": [
+    {
+      "tool": "read",
+      "resource": "*",
+      "effect": "allow"
+    },
+    {
+      "tool": "search",
+      "resource": "*",
+      "effect": "allow"
+    },
+    {
+      "tool": "edit",
+      "resource": ".agent-ops/reports/security/**",
+      "effect": "allow"
+    },
+    {
+      "tool": "edit",
+      "resource": "*",
+      "effect": "deny"
+    },
+    {
+      "tool": "shell",
+      "resource": "*",
+      "effect": "allow"
+    },
+    {
+      "tool": "subagent",
+      "resource": "*",
+      "effect": "deny"
+    },
+    {
+      "tool": "web",
+      "resource": "*",
+      "effect": "ask"
+    },
+    {
+      "tool": "skill",
+      "resource": "*",
+      "effect": "allow"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "security-review",
+  "description": "Run a severity-classified security review of the current changes or a specified scope.",
+  "agent": "ao-security-reviewer",
+  "subagent": true
+}

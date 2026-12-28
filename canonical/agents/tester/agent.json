@@ -1,0 +1,80 @@
+{
+  "name": "ao-tester",
+  "title": "Tester",
+  "description": "Testing specialist. Use to execute existing tests, create missing test cases, validate correctness and edge cases, test failure and concurrency scenarios, identify regressions, and evaluate integration behavior. Reports only actually executed evidence.",
+  "mode": "subagent",
+  "color": "#D97706",
+  "readonly": false,
+  "permissions": [
+    {
+      "tool": "read",
+      "resource": "*",
+      "effect": "allow"
+    },
+    {
+      "tool": "search",
+      "resource": "*",
+      "effect": "allow"
+    },
+    {
+      "tool": "edit",
+      "resource": "tests/**",
+      "effect": "allow"
+    },
+    {
+      "tool": "edit",
+      "resource": "test/**",
+      "effect": "allow"
+    },
+    {
+      "tool": "edit",
+      "resource": "**/*_test.*",
+      "effect": "allow"
+    },
+    {
+      "tool": "edit",
+      "resource": "**/*.test.*",
+      "effect": "allow"
+    },
+    {
+      "tool": "edit",
+      "resource": "**/*.spec.*",
+      "effect": "allow"
+    },
+    {
+      "tool": "edit",
+      "resource": "**/__tests__/**",
+      "effect": "allow"
+    },
+    {
+      "tool": "edit",
+      "resource": ".agent-ops/reports/tests/**",
+      "effect": "allow"
+    },
+    {
+      "tool": "edit",
+      "resource": "*",
+      "effect": "deny"
+    },
+    {
+      "tool": "shell",
+      "resource": "*",
+      "effect": "allow"
+    },
+    {
+      "tool": "subagent",
+      "resource": "*",
+      "effect": "deny"
+    },
+    {
+      "tool": "web",
+      "resource": "*",
+      "effect": "deny"
+    },
+    {
+      "tool": "skill",
+      "resource": "*",
+      "effect": "allow"
+    }
+  ]
+}

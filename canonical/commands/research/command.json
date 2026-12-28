@@ -1,0 +1,6 @@
+{
+  "name": "research",
+  "description": "Run a bounded repository research investigation and write an evidence-backed report under .agent-ops/research/.",
+  "agent": "ao-researcher",
+  "subagent": true
+}

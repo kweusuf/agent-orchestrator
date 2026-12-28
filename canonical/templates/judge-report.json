@@ -1,0 +1,21 @@
+{
+  "verdict": "PASS",
+  "score": 100,
+  "stage": "final_acceptance",
+  "summary": "One paragraph summary of the independent verification result.",
+  "dimensions": {
+    "correctness": "pass",
+    "architecture": "pass",
+    "security": "pass",
+    "reliability": "pass",
+    "testing": "pass",
+    "maintainability": "pass",
+    "regression": "pass",
+    "documentation": "pass",
+    "scope": "pass"
+  },
+  "findings": [],
+  "required_actions": [],
+  "optional_improvements": [],
+  "evidence_reviewed": []
+}

@@ -1,0 +1,6 @@
+{
+  "name": "verify",
+  "description": "Run independent Judge verification (Stage 2 implementation or Stage 3 final acceptance) and record the verdict.",
+  "agent": "ao-judge",
+  "subagent": true
+}

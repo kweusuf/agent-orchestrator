@@ -1,0 +1,50 @@
+{
+  "name": "ao-implementer",
+  "title": "Implementer",
+  "description": "Implementation specialist. Use to implement approved requirements and design within assigned file ownership, following repository conventions and writing unit/integration tests. Must not approve its own work.",
+  "mode": "subagent",
+  "color": "#059669",
+  "readonly": false,
+  "permissions": [
+    {
+      "tool": "read",
+      "resource": "*",
+      "effect": "allow"
+    },
+    {
+      "tool": "search",
+      "resource": "*",
+      "effect": "allow"
+    },
+    {
+      "tool": "edit",
+      "resource": ".agent-ops/**",
+      "effect": "deny"
+    },
+    {
+      "tool": "edit",
+      "resource": "*",
+      "effect": "allow"
+    },
+    {
+      "tool": "shell",
+      "resource": "*",
+      "effect": "allow"
+    },
+    {
+      "tool": "subagent",
+      "resource": "*",
+      "effect": "deny"
+    },
+    {
+      "tool": "web",
+      "resource": "*",
+      "effect": "ask"
+    },
+    {
+      "tool": "skill",
+      "resource": "*",
+      "effect": "allow"
+    }
+  ]
+}

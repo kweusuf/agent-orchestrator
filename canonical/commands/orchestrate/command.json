@@ -1,0 +1,6 @@
+{
+  "name": "orchestrate",
+  "description": "Run the hybrid multi-agent workflow for a task: classify complexity, plan, delegate, verify, and report.",
+  "agent": "ao-orchestrator",
+  "subagent": false
+}

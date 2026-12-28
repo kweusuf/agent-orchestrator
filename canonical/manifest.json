@@ -1,0 +1,77 @@
+{
+  "name": "agent-orchestrator",
+  "version": "1.0.0",
+  "description": "Hybrid multi-agent software engineering framework for Kilo Code, OpenCode, Cursor, and Jcode.",
+  "state_dir": ".agent-ops",
+  "platforms": [
+    "kilo",
+    "opencode",
+    "cursor",
+    "jcode"
+  ],
+  "limits": {
+    "max_remediation_iterations": 3
+  },
+  "milestones": [
+    {
+      "id": "M0",
+      "name": "Requirement Analysis"
+    },
+    {
+      "id": "M1",
+      "name": "Repository Research"
+    },
+    {
+      "id": "M2",
+      "name": "Architecture and Planning"
+    },
+    {
+      "id": "M3",
+      "name": "Implementation"
+    },
+    {
+      "id": "M4",
+      "name": "Testing and Security Review"
+    },
+    {
+      "id": "M5",
+      "name": "Independent Verification"
+    },
+    {
+      "id": "M6",
+      "name": "Final Acceptance"
+    }
+  ],
+  "modes": {
+    "lightweight": {
+      "agents": [
+        "ao-orchestrator",
+        "ao-implementer"
+      ],
+      "verification": "tests; judge when the change warrants independent verification"
+    },
+    "standard": {
+      "agents": [
+        "ao-orchestrator",
+        "ao-researcher",
+        "ao-architect",
+        "ao-implementer",
+        "ao-tester",
+        "ao-judge"
+      ],
+      "verification": "three-stage verification; security reviewer when applicable"
+    },
+    "comprehensive": {
+      "agents": [
+        "ao-orchestrator",
+        "ao-researcher",
+        "ao-architect",
+        "ao-security-reviewer",
+        "ao-implementer",
+        "ao-tester",
+        "ao-judge"
+      ],
+      "verification": "three-stage verification with parallel research and mandatory security review"
+    }
+  }
+}

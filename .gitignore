@@ -1,0 +1,9 @@
+dist/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Global gitignore may exclude scripts/; this repository requires it.
+!scripts/
+!scripts/**
+scripts/__pycache__/

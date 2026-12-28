@@ -116,7 +116,7 @@ python3 .agent-ops/bin/orchestrator_state.py status
 
 ## Model configuration
 
-Current defaults in `canonical/models.json`: **Orchestrator and Judge** use `deepseek-v4.1-flash` (`opencode-go/deepseek-v4.1-flash` on Kilo/OpenCode, `deepseek/deepseek-v4.1-flash` on Cursor); **Researcher, Architect, Implementer, Tester, and Security Reviewer** use `hy4-flash` (`opencode-go/hy4-flash` on Kilo/OpenCode, `tencent/hy4-flash` on Cursor). Jcode skills always inherit the session model. The base `default` remains `inherit`. Edit `canonical/models.json`, then rerun `scripts/build.py` and the installer. See [docs/operations/model-configuration.md](docs/operations/model-configuration.md).
+Current defaults in `canonical/models.json`: **Orchestrator and Judge** use `deepseek-v4.1-flash` (`opencode-go/deepseek-v4.1-flash` on Kilo/OpenCode, `deepseek/deepseek-v4.1-flash` on Cursor); **Researcher, Architect, Implementer, Tester, and Security Reviewer** use `hy4-flash` (`opencode-go/hy4-flash` on Kilo/OpenCode, `tencent/hy4-flash` on Cursor). Jcode skills always inherit the session model. The base `default` remains `inherit`. If a configured model is unavailable, the agent falls back to the parent/session model and records the fallback. Edit `canonical/models.json`, then rerun `scripts/build.py` and the installer. See [docs/operations/model-configuration.md](docs/operations/model-configuration.md).
 
 ## Security controls
 

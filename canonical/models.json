@@ -1,5 +1,5 @@
 {
-  "$comment": "Model overrides per agent and platform. Worker agents use hy4-flash; orchestrator and judge use deepseek-v4.1-flash. Kilo/OpenCode accept 'provider/model' (OpenCode also 'provider/model#variant'); Cursor accepts 'inherit' or a model ID with optional [options]. Jcode skills inherit the session model and do not support per-agent model overrides.",
+  "$comment": "Model overrides per agent and platform. Worker agents use hy4-flash; orchestrator and judge use deepseek-v4.1-flash. Kilo/OpenCode accept 'provider/model' (OpenCode also 'provider/model#variant'); Cursor accepts 'inherit' or a model ID with optional [options]. Jcode skills inherit the session model and do not support per-agent model overrides. If a configured model is unavailable, agents fall back to the parent/session model and record the fallback.",
   "default": "inherit",
   "kilo": {
     "ao-orchestrator": "opencode-go/deepseek-v4.1-flash",

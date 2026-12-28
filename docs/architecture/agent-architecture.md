@@ -42,7 +42,7 @@ Every specialist returns a concise report with evidence (`path:line`, exact comm
 
 ## Model assignment
 
-Each agent may use the platform default model or an explicit override from `canonical/models.json`. Default is `inherit` for all agents, which keeps model choice configurable and avoids hardcoding assumptions about available model IDs. See [Model Configuration](../operations/model-configuration.md).
+Each agent may use the platform default model or an explicit override from `canonical/models.json`. Default is `inherit` for all agents, which keeps model choice configurable and avoids hardcoding assumptions about available model IDs. If a configured model is unavailable, the agent falls back to the parent/session model and records the fallback. See [Model Configuration](../operations/model-configuration.md).
 
 ## Permissions mapping
 

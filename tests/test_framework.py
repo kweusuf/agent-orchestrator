@@ -171,6 +171,23 @@ class TestCanonicalAndRendering(unittest.TestCase):
         cursor_judge = common.render_cursor_agent(agent, models)
         self.assertIn('model: "deepseek/deepseek-v4.1-flash"', cursor_judge)
 
+    def test_unavailable_model_falls_back_to_parent(self) -> None:
+        rendered = common.render_all()
+        for platform, path in (
+            ("kilo", ".kilo/agent/ao-orchestrator.md"),
+            ("opencode", ".opencode/agents/ao-orchestrator.md"),
+            ("cursor", ".cursor/agents/ao-orchestrator.md"),
+            ("jcode", ".jcode/skills/ao-orchestrator/SKILL.md"),
+        ):
+            self.assertIn("parent/session model", rendered[platform][path])
+            self.assertIn("unavailable", rendered[platform][path])
+        self.assertIn("parent/session model", common.agents_block())
+        self.assertIn(
+            "parent/session model",
+            rendered["cursor"][".cursor/rules/agent-orchestrator.mdc"],
+        )
+        self.assertIn("parent/session model", common.load_json(common.CANONICAL / "models.json")["$comment"])
+
     def test_agents_md_merge_preserves_and_updates(self) -> None:
         existing = "# Project notes\n\nKeep me.\n"
         block = common.agents_block()

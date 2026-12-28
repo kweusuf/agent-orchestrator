@@ -48,6 +48,7 @@ Verified against current documentation for Kilo Code, OpenCode (V2 agent/command
 - Commands route via frontmatter `agent:`; subagent commands set `subtask: true`.
 - Workflows are legacy in current Kilo; the framework uses commands (`.kilo/command/*.md`) and agents (`.kilo/agent/*.md`) instead.
 - Model IDs depend on configured providers; no default model ID is emitted.
+- A configured per-agent `model` that is unavailable can fail the task instead of inheriting. The Orchestrator falls back to the parent/session model and records the fallback.
 
 ## Verification of capabilities
 

@@ -20,6 +20,7 @@ This repository includes the agent-orchestrator multi-agent framework. State liv
 6. Maximum three implementation-verification remediation iterations. Never weaken acceptance criteria or suppress legitimate findings.
 7. Preserve existing user changes. Do not overwrite unrelated modifications. Commit, amend, push, deploy, run production migrations, or perform destructive actions only with explicit user authorization. Before any authorized commit, audit staged changes for secrets, unsafe dependencies, vulnerable patterns, accidental sensitive files, and insecure configuration.
 8. Document non-blocking assumptions instead of asking unnecessary questions. Keep the final report concrete: mode, changes, tests actually run, verdict, outstanding issues, next actions.
+9. If a configured model is unavailable, fall back to the parent/session model (omit the model override or use the invoking agent's model) instead of aborting; never invent model IDs. Record the fallback in the report.
 
 Detailed documentation: `docs/architecture/`, `docs/agents/`, `docs/workflows/`, `docs/security/`, `docs/operations/`.
 <!-- agent-orchestrator:end -->

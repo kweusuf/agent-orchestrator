@@ -13,6 +13,7 @@ The Orchestrator (`ao-orchestrator`) is the primary coordinator. It owns the exe
 - Manage remediation up to three iterations and stop with a failure report when exhausted.
 - Maintain `.agent-ops/` state, progress, and handoff.
 - Produce the final report with actual evidence.
+- Fall back to the parent/session model when a specialist's configured model is unavailable, and record the fallback.
 
 ## Inputs
 

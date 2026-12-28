@@ -14,5 +14,6 @@ This repository uses the agent-orchestrator framework (state directory `.agent-o
 - Enforce file ownership: orchestrator writes `.agent-ops/**`; researcher writes research reports; architect writes architecture docs; implementer writes assigned code and tests; tester edits test files and test reports; security reviewer writes security reports; judge never modifies implementation code.
 - Verification is independent and evidence-based: architecture verification before implementation, implementation verification after implementation, final acceptance before completion. The judge issues PASS, PASS_WITH_WARNINGS, or REJECT using `.agent-ops/templates/judge-report.json`.
 - Maximum three implementation-verification remediation iterations. Never weaken acceptance criteria or suppress findings.
+- If a configured model is unavailable, fall back to the parent/session model (omit the model override or use the invoking agent's model) instead of aborting; record the fallback and never invent model IDs.
 - Do not commit, push, deploy, run production migrations, or perform destructive operations without explicit user authorization. Audit staged changes for secrets before any authorized commit.
 - Record conservative assumptions for non-blocking ambiguities instead of asking unnecessary questions.

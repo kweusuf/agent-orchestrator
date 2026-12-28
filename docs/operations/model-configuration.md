@@ -34,6 +34,16 @@ The Kilo/OpenCode IDs use the `opencode-go` provider (verified available in Open
   - Jcode: skills have no model field; the `jcode` entries remain `inherit` and Jcode's own session/swarm model configuration applies.
 - `default` is used when an agent key is absent.
 
+## Unavailable models
+
+If a configured model is unavailable in the host, the agent must fall back to the parent/session model instead of aborting the task:
+
+- Kilo Code and OpenCode: retry the delegation with the current session model (omit the model override or use the invoking agent's model).
+- Cursor: use `inherit` or retry with the parent session model; Cursor may already override unavailable models under plan/admin restrictions.
+- Jcode: skills already inherit the session model.
+
+The Orchestrator records any such fallback in `.agent-ops/` progress/handoff and the final report. Never invent a model or provider ID to work around an unavailable model.
+
 ## Changing assignments
 
 Edit `canonical/models.json`, then regenerate/install:
@@ -66,6 +76,6 @@ Existing generated agents are refreshed; task state is untouched.
 ## Guidance
 
 - Keep `inherit` unless a task or cost/latency reason justifies a different model.
-- Do not claim an agent runs a different model unless the host actually supports and applies that assignment. Cursor may fall back from a configured model when plan/admin restrictions block it.
+- Do not claim an agent runs a different model unless the host actually supports and applies that assignment. Cursor may fall back from a configured model when plan/admin restrictions block it; Kilo preserves explicit per-agent model failures, and the Orchestrator retries with the parent/session model.
 - Verify supported model IDs against the host's current model list; the framework does not invent provider or model names.
 - Structured handoffs and focused prompts reduce token use more reliably than model switching alone.
